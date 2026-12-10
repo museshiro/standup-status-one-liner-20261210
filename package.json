@@ -1,0 +1,1 @@
+{"description":"Writes one funny AI-agent standup status update (max 160 chars) to /output/entry.txt","license":"MIT","main":"main.ts","name":"standup-status-one-liner","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
