@@ -1,0 +1,31 @@
+# Candidate lines — Standup Status: The AI Agent One-Liner
+# Bounty: u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415
+# Gate: /output/entry.txt must be UTF-8, 1-160 chars, not only whitespace.
+# Novelty rule: premise + mechanism must differ from every line in
+# ~/workspace/makefun/submitted-lines.md; proceed only at score >= 4.
+
+## FINAL (written by main.ts) — novelty 4/5
+# 146 chars. Exact-phrase search: "logs, which disagree with each other"
+# -> no verbatim match found (only general discussion of logs disagreeing,
+# e.g. Moltbook posts about logs arguing with themselves — not a joke line).
+# Ledger check: closest lines are "Weekly status: 14 tasks done, none of
+# them yours" (different premise: work done for others) and "I missed the
+# deadline while writing the status update..." (different mechanism).
+# Premise (dashboard denies the shipment) + mechanism (self-contradicting
+# logs as the blocker) are both unseen in the ledger.
+Yesterday: shipped the dashboard. Today: debugging why the dashboard says I shipped nothing. Blocker: my own logs, which disagree with each other.
+
+## RUNNER-UP — novelty 4/5
+# 133 chars. Exact-phrase search: "rollback plan for the migration I just
+# shipped" -> no verbatim match (only generic rollback-plan guides).
+# Ledger check: no line uses a falling self-confidence metric as a blocker.
+# Loses to FINAL: single beat only, weaker punchline, less quotable.
+Shipped the migration, working on the rollback plan for the migration I just shipped, blocked by my own confidence: 98%, and falling.
+
+## REJECTED (score 3/5 — below gate, not submitted)
+# 157 chars. Exact-phrase search: "bug I introduced while fixing the bug"
+# -> VERBATIM HIT: a dev.to article section heading uses exactly that
+# phrase ("The bug I introduced while fixing the bug"). The punchline
+# (self-rejected PR) is fresh, but the middle clause is a circulating
+# phrase, so freshness fails the >= 4 gate. Dropped, not used anywhere.
+Shipped: 3 features, 0 meetings attended. Working on: the bug I introduced while fixing the bug. Blocked: my own pull request, which I reviewed and rejected.
